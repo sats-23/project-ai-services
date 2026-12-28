@@ -227,11 +227,11 @@ async def similarity_search(req: SimilaritySearchRequest, response: Response) ->
 
     results = [
         SimilaritySearchResult(
-            page_content=doc.get("page_content", ""),
-            filename=doc.get("filename", ""),
-            type=doc.get("type", ""),
-            source=doc.get("source", ""),
-            chunk_id=str(doc.get("chunk_id", "")),
+            page_content=doc.get("page_content") or doc.get("text") or "",
+            filename=doc.get("filename") or "",
+            type=doc.get("type") or "",
+            source=doc.get("source") or "",
+            chunk_id=str(doc.get("chunk_id") or ""),
             score=float(score),
         )
         for doc, score in zip(docs, scores)

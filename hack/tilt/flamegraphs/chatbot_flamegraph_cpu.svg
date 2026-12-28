@@ -1,0 +1,1018 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" width="1200" height="1656"
+     xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<style type="text/css">
+    .func_g:hover { stroke:black; stroke-width:0.5; cursor:pointer; }
+</style>
+<svg class="func_g" x="0.0" y="792" width="1198.6202928774371" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 99.97% (312 312 0.0009711580000000001 3.330980084)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="0.05589990282258234" y="768" width="1018.3596997406763" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/events.py:86:_run 84.95% (504 504 0.00023800600000000002 2.830451334)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run</text>
+</g></svg>
+<svg class="func_g" x="0.05589990282258234" y="744" width="1018.2739841794221" height="23"><g>
+    <title>~:0:&lt;method 'run' of '_contextvars.Context' objects&gt; 84.94% (528 528 0.0005248397975201735 2.830213328)</title>
+    <rect height="100%" width="100%" fill="rgb(44, 255, 210)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'run' of '_contextvars.Context' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="0.39944418429713985" y="720" width="1012.388963867435" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/anyio/_core/_tasks.py:322:_run_coro 84.45% (213 213 0.00017992419806262924 2.813872419489571)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_coro</text>
+</g></svg>
+<svg class="func_g" x="0.5488984995701527" y="696" width="1012.0793014284462" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/base.py:144:coro 84.42% (141 141 6.328762776231012e-05 2.8130125812364515)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">coro</text>
+</g></svg>
+<svg class="func_g" x="0.5624621113640554" y="672" width="1012.0429453890072" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:47:__call__ 84.42% (141 141 7.39032234390108e-05 2.812911631590948)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="0.5655380232217431" y="648" width="1012.0084521091139" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:31:wrapped_app 84.42% (141 141 0.0006246263689927481 2.8128158542612063)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 215, 125)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapped_app</text>
+</g></svg>
+<svg class="func_g" x="0.5655679151381506" y="624" width="505.46279130958663" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:15:__call__ 42.21% (71 71 3.7063332748530526e-05 1.4062928754670883)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="0.5655679151381506" y="600" width="505.4471023751955" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/routing.py:679:__call__ 42.20% (71 71 2.8727757913105002e-05 1.4062493120759834)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="0.5655679151381506" y="576" width="505.4367563507546" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:2791:app 42.20% (71 71 7.143864136442068e-05 1.4062205843180702)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="0.5958275381319478" y="552" width="505.3671582454813" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:1314:handle 42.20% (71 71 2.7273244854725008e-05 1.406027331583079)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">handle</text>
+</g></svg>
+<svg class="func_g" x="0.596922554660109" y="528" width="505.35624103333646" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/routing.py:280:handle 42.20% (71 71 4.127337054556027e-05 1.405997017810927)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">handle</text>
+</g></svg>
+<svg class="func_g" x="0.596922554660109" y="504" width="505.3413768277233" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:142:app 42.20% (71 71 2.899976035509838e-05 1.4059557444403814)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="0.5975380400232493" y="480" width="505.32864431190796" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:31:wrapped_app 42.19% (71 71 2.3412210190988233e-05 1.4059203901229762)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 215, 125)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapped_app</text>
+</g></svg>
+<svg class="func_g" x="0.5975529838700704" y="456" width="252.19562221275538" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:15:__call__ 21.10% (35 35 1.8529048446534807e-05 0.7030471057835329)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="253.79317519662544" y="456" width="252.1243429441599" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:145:app 21.09% (35 35 4.3911690103374924e-05 0.7028491849701695)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="253.79317519662544" y="432" width="251.9963374631934" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:428:app 21.08% (25 25 8.932243186924167e-05 0.7024937527469286)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="254.06022516020062" y="408" width="251.38180147031946" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:363:run_endpoint_function 21.03% (10 10 1.4968769502250817e-05 0.7007873735156684)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 215, 125)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run_endpoint_function</text>
+</g></svg>
+<svg class="func_g" x="254.06301965955615" y="384" width="251.3733763815466" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/app.py:333:chat_completion 21.03% (10 10 5.785584517098276e-05 0.7007639796108845)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">chat_completion</text>
+</g></svg>
+<svg class="func_g" x="254.0822997426044" y="360" width="250.87855689590475" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/query_rephrasing.py:189:rephrase_query_with_context 20.99% (1 1 1.6008631919453755e-05 0.6993900166480752)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">rephrase_query_with_context</text>
+</g></svg>
+<svg class="func_g" x="254.39209198882972" y="336" width="250.51221893377152" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/retry_utils.py:180:wrapper 20.96% (1 1 1.198816386217202e-05 0.6983728077336179)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapper</text>
+</g></svg>
+<svg class="func_g" x="254.39428371113027" y="312" width="247.24646394202114" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/query_rephrasing.py:114:call_llm_for_rephrasing 20.69% (1 1 8.182916660996053e-06 0.6893048010473926)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">call_llm_for_rephrasing</text>
+</g></svg>
+<svg class="func_g" x="254.40326927496884" y="288" width="247.2333798948001" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:695:post 20.69% (1 1 3.146004050665159e-06 0.6892684706343692)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">post</text>
+</g></svg>
+<svg class="func_g" x="254.40326927496884" y="264" width="247.23224689183834" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:557:request 20.69% (8 8 6.420470681321189e-05 0.6892653246303185)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">request</text>
+</g></svg>
+<svg class="func_g" x="255.16803381977076" y="240" width="245.5044480536708" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:752:send 20.54% (8 8 9.393214282155642e-05 0.6844677536378425)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="255.16839230312758" y="216" width="245.2064857439274" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/adapters.py:634:send 20.52% (8 8 6.98971321380485e-05 0.6836404030791442)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="255.51305857929566" y="192" width="244.82716310810912" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:598:urlopen 20.49% (8 8 7.511763352563242e-05 0.6825871396816984)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">urlopen</text>
+</g></svg>
+<svg class="func_g" x="255.64392719275753" y="168" width="244.64031456382267" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:383:_make_request 20.47% (8 8 6.135597945841037e-05 0.6820683181984024)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_make_request</text>
+</g></svg>
+<svg class="func_g" x="256.111408055678" y="144" width="244.13363011194386" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connection.py:607:getresponse 20.43% (8 8 9.550843583044397e-05 0.6806614098390644)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="256.28020903838" y="120" width="243.92305238448353" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:1434:getresponse 20.41% (8 8 2.3985555066637752e-05 0.6800766996432892)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="256.3119664374616" y="96" width="243.88265681949628" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:336:begin 20.41% (8 8 6.598364211664799e-05 0.6799645334659968)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">begin</text>
+</g></svg>
+<svg class="func_g" x="256.6512553878075" y="72" width="243.5128151250879" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:303:_read_status 20.38% (8 8 5.1987702542388416e-05 0.6789375957544379)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_read_status</text>
+</g></svg>
+<svg class="func_g" x="256.6519817128235" y="48" width="243.48951098997" height="23"><g>
+    <title>~:0:&lt;method 'readline' of '_io.BufferedReader' objects&gt; 20.37% (8 8 2.5530414420734923e-05 0.6788728872709173)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'readline' of '_io.BufferedReader' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="256.6519817128235" y="24" width="243.48031645789462" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:706:readinto 20.37% (8 8 1.866991448388833e-05 0.6788473568564966)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">readinto</text>
+</g></svg>
+<svg class="func_g" x="256.6568488962233" y="0" width="243.46872548518462" height="23"><g>
+    <title>~:0:&lt;method 'recv_into' of '_socket.socket' objects&gt; 20.37% (12 12 0.678815172256519 0.678815172256519)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'recv_into' of '_socket.socket' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="502.6407476531514" y="312" width="2.259245848066133" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/llm_utils.py:652:tokenize_with_llm 0.27% (5 5 1.845412273339748e-05 0.009049932777251848)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">tokenize_with_llm</text>
+</g></svg>
+<svg class="func_g" x="502.6592336125406" y="288" width="2.232851615082948" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:695:post 0.27% (5 5 1.2500129340671293e-05 0.008976644033370597)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">post</text>
+</g></svg>
+<svg class="func_g" x="502.6592336125406" y="264" width="2.228349814278827" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:557:request 0.27% (0 0 8.350053464511189e-07 0.008964143904029926)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">request</text>
+</g></svg>
+<svg class="func_g" x="502.66917965100686" y="240" width="2.205879167825146" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:752:send 0.27% (0 0 1.2216213631781551e-06 0.008901749764604124)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="502.66918431321216" y="216" width="2.2020040606246645" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/adapters.py:634:send 0.27% (0 0 9.090373889046511e-07 0.008890989772475941)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="502.6736668223245" y="192" width="2.197070833067693" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:598:urlopen 0.27% (0 0 9.769318905098054e-07 0.008877291702478562)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">urlopen</text>
+</g></svg>
+<svg class="func_g" x="502.67536881579736" y="168" width="2.194640800423674" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:383:_make_request 0.27% (0 0 7.979566207438109e-07 0.008870544242145692)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_make_request</text>
+</g></svg>
+<svg class="func_g" x="502.68144857286313" y="144" width="2.1880511865576175" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connection.py:607:getresponse 0.27% (0 0 1.242121621731221e-06 0.008852246891992974)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="502.6836438904658" y="120" width="2.1853125473362836" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:1434:getresponse 0.27% (0 0 3.119407861561782e-07 0.008844642525213178)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="502.68405690688377" y="96" width="2.1847871884582277" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:336:begin 0.27% (0 0 8.581410410611924e-07 0.00884318376366159)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">begin</text>
+</g></svg>
+<svg class="func_g" x="502.6884694819361" y="72" width="2.1799772639604806" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:303:_read_status 0.26% (0 0 6.761188038580364e-07 0.008829828068694884)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_read_status</text>
+</g></svg>
+<svg class="func_g" x="502.68847892805474" y="48" width="2.1796741852862875" height="23"><g>
+    <title>~:0:&lt;method 'readline' of '_io.BufferedReader' objects&gt; 0.26% (0 0 3.320322387024689e-07 0.008828986511550832)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'readline' of '_io.BufferedReader' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="502.68847892805474" y="24" width="2.179554607083659" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:706:readinto 0.26% (0 0 2.428089650371859e-07 0.00882865447931213)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">readinto</text>
+</g></svg>
+<svg class="func_g" x="502.68854222752856" y="0" width="2.1794038623070877" height="23"><g>
+    <title>~:0:&lt;method 'recv_into' of '_socket.socket' objects&gt; 0.26% (0 0 0.008828235906992615 0.008828235906992615)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'recv_into' of '_socket.socket' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="507.0283592247248" y="624" width="505.32021263061944" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:145:app 42.19% (71 71 8.783578857532252e-05 1.4058969779127848)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="507.0283592247248" y="600" width="505.06416549747127" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:428:app 42.17% (50 50 0.00017867010407092852 1.4051860130298583)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="507.5625346136569" y="576" width="503.83491985889685" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:363:run_endpoint_function 42.07% (20 20 2.9941768812295995e-05 1.401772772386343)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 215, 125)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run_endpoint_function</text>
+</g></svg>
+<svg class="func_g" x="507.5681244020251" y="552" width="503.81806730062726" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/app.py:333:chat_completion 42.07% (20 20 0.00011572803898737801 1.4017259779662303)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">chat_completion</text>
+</g></svg>
+<svg class="func_g" x="507.606690016201" y="528" width="502.828288505471" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/query_rephrasing.py:189:rephrase_query_with_context 41.99% (2 2 3.202178748636295e-05 1.3989776637923155)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">rephrase_query_with_context</text>
+</g></svg>
+<svg class="func_g" x="508.2263620483561" y="504" width="502.09550906306515" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/retry_utils.py:180:wrapper 41.92% (2 2 2.3979715285956003e-05 1.3969429585250648)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapper</text>
+</g></svg>
+<svg class="func_g" x="508.2307461122843" y="480" width="495.5630762571563" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/query_rephrasing.py:114:call_llm_for_rephrasing 41.38% (1 1 1.636814561390548e-05 1.3788043827559286)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">call_llm_for_rephrasing</text>
+</g></svg>
+<svg class="func_g" x="508.24871977906173" y="456" width="495.53690446548285" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:695:post 41.38% (1 1 6.292897085054235e-06 1.3787317116637967)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">post</text>
+</g></svg>
+<svg class="func_g" x="508.24871977906173" y="432" width="495.53463813940044" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:557:request 41.38% (15 15 0.00012842755630470285 1.3787254187667117)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">request</text>
+</g></svg>
+<svg class="func_g" x="508.2636148667729" y="408" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:511:prepare_request 0.13% (15 15 0.00012628054393650667 0.004206277237937893)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">prepare_request</text>
+</g></svg>
+<svg class="func_g" x="509.77846497240284" y="408" width="492.0785522294139" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:752:send 41.09% (15 15 0.00018789082856701767 1.3691289211056519)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="509.7791820404151" y="384" width="491.4825434130731" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/adapters.py:634:send 41.04% (15 15 0.00013981401549441027 1.3674739861992427)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="510.4686119870026" y="360" width="490.7237909541462" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:598:urlopen 40.98% (15 15 0.00015025649345546142 1.3653671617779009)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">urlopen</text>
+</g></svg>
+<svg class="func_g" x="510.73038619419265" y="336" width="490.3500410667491" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:383:_make_request 40.95% (15 15 0.0001227292966144922 1.3643293722050596)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_make_request</text>
+</g></svg>
+<svg class="func_g" x="511.6654800186805" y="312" width="489.3365289863701" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connection.py:607:getresponse 40.86% (15 15 0.00019104386000660608 1.3615151579285254)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="512.0031296831096" y="288" width="488.91531402733915" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:1434:getresponse 40.83% (15 15 4.7977887863920465e-05 1.3603455723121887)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="512.0666534551364" y="264" width="488.83451148256694" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:336:begin 40.82% (15 15 0.0001319859295951397 1.3601212082621883)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">begin</text>
+</g></svg>
+<svg class="func_g" x="512.7453272305792" y="240" width="488.09472358554183" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:303:_read_status 40.76% (15 15 0.00010399009553674693 1.3580670426516148)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_read_status</text>
+</g></svg>
+<svg class="func_g" x="512.7467800858527" y="216" width="488.04810873012786" height="23"><g>
+    <title>~:0:&lt;method 'readline' of '_io.BufferedReader' objects&gt; 40.75% (15 15 5.106804311154686e-05 1.3579376073995402)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'readline' of '_io.BufferedReader' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="512.7467800858527" y="192" width="488.0297170678275" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:706:readinto 40.75% (15 15 3.734510462853101e-05 1.3578865393564286)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">readinto</text>
+</g></svg>
+<svg class="func_g" x="512.7565158279992" y="168" width="488.0065318470824" height="23"><g>
+    <title>~:0:&lt;method 'recv_into' of '_socket.socket' objects&gt; 40.75% (23 23 1.3578221610618935 1.3578221610618935)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'recv_into' of '_socket.socket' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="1002.8570172018168" y="408" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:831:merge_environment_settings 0.16% (15 15 7.48545257053894e-05 0.005204820330105816)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">merge_environment_settings</text>
+</g></svg>
+<svg class="func_g" x="1002.9183961101977" y="384" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/utils.py:873:get_environ_proxies 0.15% (15 15 1.9982053805527697e-05 0.004883717067025787)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">get_environ_proxies</text>
+</g></svg>
+<svg class="func_g" x="1004.7938223694407" y="480" width="5.519412679215731" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/llm_utils.py:652:tokenize_with_llm 0.54% (10 10 3.691346015008365e-05 0.018102422843945143)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">tokenize_with_llm</text>
+</g></svg>
+<svg class="func_g" x="1004.8307995118986" y="456" width="5.4666167548853055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:695:post 0.54% (10 10 2.500379091186478e-05 0.017955824646577884)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">post</text>
+</g></svg>
+<svg class="func_g" x="1004.8307995118986" y="432" width="5.45761188117837" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:557:request 0.54% (0 0 1.6702466449704561e-06 0.017930820855666017)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">request</text>
+</g></svg>
+<svg class="func_g" x="1004.8506943993383" y="408" width="5.412664238616449" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:752:send 0.53% (0 0 2.443587926645682e-06 0.01780601494575815)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="1004.8507037250663" y="384" width="5.404912929205062" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/adapters.py:634:send 0.53% (0 0 1.8183316495202582e-06 0.01778449192099144)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="1004.8596700099379" y="360" width="5.395045080081786" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:598:urlopen 0.53% (0 0 1.9541398380545196e-06 0.017757091910257455)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">urlopen</text>
+</g></svg>
+<svg class="func_g" x="1004.8630744778255" y="336" width="5.390184328126015" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:383:_make_request 0.53% (0 0 1.5961387244929858e-06 0.017743595082924613)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_make_request</text>
+</g></svg>
+<svg class="func_g" x="1004.8752357099476" y="312" width="5.377003238330349" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connection.py:607:getresponse 0.53% (0 0 2.48459423662299e-06 0.01770699521223598)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="1004.8796269654961" y="288" width="5.371525186015286" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:1434:getresponse 0.53% (0 0 6.239697191415568e-07 0.01769178432986851)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="1004.8804531150402" y="264" width="5.370474319805618" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:336:begin 0.53% (0 0 1.7165245717714893e-06 0.017688866394555032)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">begin</text>
+</g></svg>
+<svg class="func_g" x="1004.8892795120307" y="240" width="5.360853111643218" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:303:_read_status 0.53% (0 0 1.3524286623372313e-06 0.0176621512306292)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_read_status</text>
+</g></svg>
+<svg class="func_g" x="1004.8892984069371" y="216" width="5.360246868652218" height="23"><g>
+    <title>~:0:&lt;method 'readline' of '_io.BufferedReader' objects&gt; 0.53% (0 0 6.641583015867468e-07 0.017660467878537648)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'readline' of '_io.BufferedReader' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="1004.8892984069371" y="192" width="5.360007678457087" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:706:readinto 0.53% (0 0 4.856865419434166e-07 0.01765980372023606)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">readinto</text>
+</g></svg>
+<svg class="func_g" x="1004.8894250237718" y="168" width="5.359706146307161" height="23"><g>
+    <title>~:0:&lt;method 'recv_into' of '_socket.socket' objects&gt; 0.53% (0 0 0.01765896645731874 0.01765896645731874)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 165, 95)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'recv_into' of '_socket.socket' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="1013.8026760048505" y="720" width="3.8783263483083443" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/profile_chatbot.py:145:main 0.41% (54 54 2.9248130802943243e-05 0.013545626066803903)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 215, 125)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">main</text>
+</g></svg>
+<svg class="func_g" x="1013.8026760048505" y="696" width="3.852804057891894" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/profile_chatbot.py:109:run_workloads 0.40% (54 54 6.0366014258747955e-05 0.013474758441789537)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 140, 79)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run_workloads</text>
+</g></svg>
+<svg class="func_g" x="1013.8026760048505" y="672" width="3.826223873390302" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/httpx/_client.py:1838:post 0.40% (62 62 3.4480032498985825e-05 0.013400953367192575)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 90, 49)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">post</text>
+</g></svg>
+<svg class="func_g" x="1013.8026760048505" y="648" width="3.8138062228364786" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/httpx/_client.py:1485:request 0.40% (62 62 4.917126144295548e-05 0.013366473334693589)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">request</text>
+</g></svg>
+<svg class="func_g" x="1014.7431916098574" y="624" width="2.8555820631201727" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/httpx/_client.py:1594:send 0.32% (62 62 6.770222191212901e-05 0.010705776770144266)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 240, 141)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="1014.7604907615286" y="600" width="2.5850579360979467" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/httpx/_client.py:1645:_send_handling_auth 0.30% (62 62 7.076927839888668e-05 0.009954613685706024)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_send_handling_auth</text>
+</g></svg>
+<svg class="func_g" x="1014.7747527693633" y="576" width="2.5384956634386953" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/httpx/_client.py:1679:_send_handling_redirects 0.29% (62 62 3.917377327720918e-05 0.00982532443992166)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 215, 125)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_send_handling_redirects</text>
+</g></svg>
+<svg class="func_g" x="1014.7747527693633" y="552" width="2.516681838497129" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/httpx/_client.py:1717:_send_single_request 0.29% (62 62 0.00019233555678551344 0.009764754093731589)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_send_single_request</text>
+</g></svg>
+<svg class="func_g" x="1015.2567618355288" y="528" width="1.9409382096744308" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/httpx/_transports/asgi.py:99:handle_async_request 0.25% (62 62 0.00016002790441297916 0.008166089439186409)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">handle_async_request</text>
+</g></svg>
+<svg class="func_g" x="1015.2567618355288" y="504" width="1.7862635620030463" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/applications.py:1175:__call__ 0.23% (62 62 8.346309035240546e-05 0.007736605064878865)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1015.3417143283557" y="480" width="1.6712526436172457" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/applications.py:92:__call__ 0.22% (62 62 2.9791966200848987e-05 0.007417254783076995)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1015.3417143283557" y="456" width="1.6605233548439728" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py:149:__call__ 0.22% (62 62 3.167967657629404e-05 0.007387462816876146)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 190, 110)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1015.3417143283557" y="432" width="1.6491142254182933" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py:149:__call__ 0.22% (62 62 3.294319414222319e-05 0.007355783140299852)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 115, 64)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1015.3417143283557" y="408" width="1.6372500523495206" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/auth/middleware.py:39:__call__ 0.22% (62 62 0.0001415101843973408 0.007322839946157629)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 140, 79)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1016.3459346809898" y="384" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/auth/verifier.py:54:verify 0.13% (11 11 0.0001258211927048268 0.004380658905423704)</title>
+    <rect height="100%" width="100%" fill="rgb(255, 140, 79)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">verify</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="840" width="1" height="23"><g>
+    <title>~:0:&lt;built-in method _scproxy._get_proxy_settings&gt; 0.10% (36 36 0.003354418 0.003354418)</title>
+    <rect height="100%" width="100%" fill="rgb(214, 214, 255)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;built-in method _scproxy._get_proxy_settings&gt;</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="864" width="1" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py:2703:proxy_bypass_macosx_sysconf 0.10% (36 36 0.003354418 0.003354418)</title>
+    <rect height="100%" width="100%" fill="rgb(204, 204, 204)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">proxy_bypass_macosx_sysconf</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="888" width="1" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py:2717:proxy_bypass 0.00% (36 36 5.1123000000000005e-05 0.0038602500000000004)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">proxy_bypass</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="912" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/utils.py:810:should_bypass_proxies 0.00% (36 36 5.1212000000000004e-05 0.006414292)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">should_bypass_proxies</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="936" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/utils.py:873:get_environ_proxies 0.00% (36 36 0.000138675 0.007084457000000001)</title>
+    <rect height="100%" width="100%" fill="rgb(204, 204, 204)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">get_environ_proxies</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="960" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:831:merge_environment_settings 0.00% (36 36 4.767e-05 0.011650794)</title>
+    <rect height="100%" width="100%" fill="rgb(204, 204, 204)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">merge_environment_settings</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="984" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:557:request 0.01% (36 36 0.000178576 0.012416831000000001)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">request</text>
+</g></svg>
+<svg class="func_g" x="22.08018682784223" y="1008" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:695:post 0.01% (36 36 0.000306382 3.2891434160000004)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">post</text>
+</g></svg>
+<svg class="func_g" x="25.499700608584508" y="840" width="1" height="23"><g>
+    <title>~:0:&lt;method 'compute_language_confidence_values' of 'lingua.LanguageDetector' objects&gt; 0.12% (12 12 0.003943792000000001 0.003943792000000001)</title>
+    <rect height="100%" width="100%" fill="rgb(230, 230, 255)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'compute_language_confidence_values' of 'lingua.LanguageDetector' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="25.499700608584508" y="864" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/lang_utils.py:192:detect_language 0.12% (12 12 0.003943792000000001 0.003943792000000001)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">detect_language</text>
+</g></svg>
+<svg class="func_g" x="25.499700608584508" y="888" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/app.py:333:chat_completion 0.00% (12 12 7.9499e-05 0.004023291)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">chat_completion</text>
+</g></svg>
+<svg class="func_g" x="25.499700608584508" y="912" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:363:run_endpoint_function 0.01% (39 39 0.00023145400000000002 2.8034267870000003)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run_endpoint_function</text>
+</g></svg>
+<svg class="func_g" x="25.499700608584508" y="936" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:428:app 0.00% (39 39 5.9883e-05 2.803520375)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="25.499700608584508" y="960" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:145:app 0.01% (99 99 0.000357337 2.810346795)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="25.499700608584508" y="984" width="1" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:31:wrapped_app 0.01% (141 141 0.00017567 2.811768712)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapped_app</text>
+</g></svg>
+<svg class="func_g" x="26.920019191938632" y="840" width="1" height="23"><g>
+    <title>~:0:&lt;method 'control' of 'select.kqueue' objects&gt; 0.12% (312 312 0.003986379 0.003986379)</title>
+    <rect height="100%" width="100%" fill="rgb(166, 166, 255)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'control' of 'select.kqueue' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="26.920019191938632" y="864" width="1" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/selectors.py:558:select 0.12% (300 11 0.003933295 0.00013875)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">select</text>
+</g></svg>
+<svg class="func_g" x="26.920019191938632" y="888" width="1" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (300 11 0.00041170100000000005 0.000147958)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="30.83825567269839" y="840" width="1165.6937713787088" height="23"><g>
+    <title>~:0:&lt;method 'recv_into' of '_socket.socket' objects&gt; 97.22% (56 56 3.2395531650000002 3.2395531650000002)</title>
+    <rect height="100%" width="100%" fill="rgb(198, 198, 255)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'recv_into' of '_socket.socket' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="30.83825567269839" y="864" width="1165.6937713787088" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:706:readinto 97.22% (56 56 3.2395531650000002 3.2395531650000002)</title>
+    <rect height="100%" width="100%" fill="rgb(204, 204, 204)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">readinto</text>
+</g></svg>
+<svg class="func_g" x="30.94867675286291" y="888" width="1165.5833502985442" height="23"><g>
+    <title>~:0:&lt;method 'readline' of '_io.BufferedReader' objects&gt; 0.00% (36 36 8.909200000000001e-05 3.2394293380000003)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'readline' of '_io.BufferedReader' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="912" width="1165.540920135836" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:303:_read_status 0.00% (36 36 0.00012183 3.239551168)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_read_status</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="936" width="1165.540920135836" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:336:begin 0.01% (36 36 0.000248083 3.2398599540000004)</title>
+    <rect height="100%" width="100%" fill="rgb(204, 204, 204)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">begin</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="960" width="1165.540920135836" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py:1434:getresponse 0.01% (36 36 0.00031487100000000004 3.244760455)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="984" width="1165.540920135836" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connection.py:607:getresponse 0.00% (36 36 0.00011445800000000001 3.2452957070000004)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">getresponse</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1008" width="1165.540920135836" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:383:_make_request 0.01% (36 36 0.000455762 3.248085918)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_make_request</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1032" width="1165.540920135836" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py:598:urlopen 0.01% (36 36 0.00029278800000000004 3.254799622)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">urlopen</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1056" width="1165.540920135836" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/adapters.py:634:send 0.01% (36 36 0.00035845800000000003 3.257275415)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1080" width="1165.540920135836" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:752:send 0.01% (36 36 0.000333546 3.2623015410000002)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">send</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1104" width="1165.540920135836" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:557:request 0.01% (36 36 0.00044824000000000003 3.266249621)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">request</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1128" width="1165.540920135836" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/requests/sessions.py:695:post 0.01% (36 36 0.000306382 3.2891434160000004)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">post</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1152" width="161.8606281434619" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/backend_utils.py:48:search_only 0.00% (12 12 4.75e-05 0.459212375)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">search_only</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1176" width="161.8606281434619" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py:54:run 0.01% (12 12 0.000296081 0.459818375)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1200" width="161.8606281434619" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/selectors.py:558:select 0.00% (27 27 0.00014871800000000002 0.49407062700000004)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">select</text>
+</g></svg>
+<svg class="func_g" x="30.99110691557134" y="1224" width="161.8606281434619" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (300 11 0.00041170100000000005 0.000147958)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="193.85173505903325" y="1152" width="989.7769712024932" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/query_rephrasing.py:114:call_llm_for_rephrasing 0.00% (3 3 1.2751e-05 2.793658917)</title>
+    <rect height="100%" width="100%" fill="rgb(204, 204, 204)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">call_llm_for_rephrasing</text>
+</g></svg>
+<svg class="func_g" x="193.85173505903325" y="1176" width="989.7769712024932" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/retry_utils.py:180:wrapper 0.00% (3 3 3.3166e-05 2.793806167)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapper</text>
+</g></svg>
+<svg class="func_g" x="193.85173505903325" y="1200" width="1.9710874347958591" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/app.py:532:&lt;lambda&gt; 0.00% (6 6 2.4414e-05 0.008488416)</title>
+    <rect height="100%" width="100%" fill="rgb(218, 218, 218)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;lambda&gt;</text>
+</g></svg>
+<svg class="func_g" x="193.85173505903325" y="1224" width="1.9710874347958591" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/conversation_utils.py:38:truncate_history_by_tokens 0.00% (6 6 4.791e-06 0.008493207000000001)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">truncate_history_by_tokens</text>
+</g></svg>
+<svg class="func_g" x="193.85173505903325" y="1248" width="1.9710874347958591" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py:54:run 0.00% (3 3 2.4666e-05 0.008523540000000001)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run</text>
+</g></svg>
+<svg class="func_g" x="193.85173505903325" y="1272" width="1.9710874347958591" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/selectors.py:558:select 0.00% (27 27 0.00014871800000000002 0.49407062700000004)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">select</text>
+</g></svg>
+<svg class="func_g" x="193.85173505903325" y="1296" width="1.9710874347958591" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (300 11 0.00041170100000000005 0.000147958)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1200" width="976.8979751305404" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/query_rephrasing.py:189:rephrase_query_with_context 0.00% (3 3 4.7959000000000006e-05 2.793860834)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">rephrase_query_with_context</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1224" width="976.8979751305404" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/app.py:333:chat_completion 0.00% (3 3 6.404300000000001e-05 2.7979302080000004)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">chat_completion</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1248" width="976.8979751305404" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:363:run_endpoint_function 0.01% (39 39 0.00023145400000000002 2.8034267870000003)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run_endpoint_function</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1272" width="976.8979751305404" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:428:app 0.00% (39 39 5.9883e-05 2.803520375)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1296" width="976.8979751305404" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:145:app 0.01% (99 99 0.000357337 2.810346795)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1320" width="976.8979751305404" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:31:wrapped_app 0.01% (141 141 0.00017567 2.811768712)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapped_app</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1344" width="487.8296908664986" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:142:app 0.00% (141 141 4.6824000000000004e-05 2.811815536)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1368" width="487.8296908664986" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/routing.py:280:handle 0.00% (141 141 5.7999000000000005e-05 2.811886244)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">handle</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1392" width="487.8296908664986" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:1314:handle 0.00% (141 141 8.2546e-05 2.8119687900000003)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">handle</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1416" width="487.8296908664986" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:2791:app 0.00% (141 141 5.4546e-05 2.812029417)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1440" width="487.8296908664986" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/routing.py:679:__call__ 0.00% (141 141 0.000142876 2.812415919)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1464" width="487.8296908664986" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:15:__call__ 0.00% (141 141 5.7455000000000005e-05 2.812473374)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1488" width="487.8296908664986" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:31:wrapped_app 0.00% (141 141 7.4126e-05 2.8125605)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapped_app</text>
+</g></svg>
+<svg class="func_g" x="198.01295245866348" y="1512" width="243.35521163722467" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:142:app 0.00% (141 141 4.6824000000000004e-05 2.811815536)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="442.3681640958881" y="1512" width="243.47447922927398" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:47:__call__ 0.02% (141 141 0.000624709 2.8131879580000003)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="442.3681640958881" y="1536" width="243.47447922927398" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/base.py:144:coro 0.00% (141 141 7.391300000000001e-05 2.8132837480000004)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">coro</text>
+</g></svg>
+<svg class="func_g" x="442.3681640958881" y="1560" width="243.47447922927398" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/anyio/_core/_tasks.py:322:_run_coro 0.00% (141 141 6.3296e-05 2.8133847110000003)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_coro</text>
+</g></svg>
+<svg class="func_g" x="442.3681640958881" y="1584" width="243.47447922927398" height="23"><g>
+    <title>~:0:&lt;method 'run' of '_contextvars.Context' objects&gt; 0.01% (213 213 0.000179948 2.814244663)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'run' of '_contextvars.Context' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="442.3697978418825" y="1608" width="243.47284548327966" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/events.py:86:_run 0.02% (528 528 0.00052488 2.830430121)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run</text>
+</g></svg>
+<svg class="func_g" x="442.3697978418825" y="1632" width="243.45280139076013" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (504 504 0.00023800600000000002 2.830451334)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="686.8426433251622" y="1344" width="488.0682842640416" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:47:__call__ 0.02% (141 141 0.000624709 2.8131879580000003)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="686.8426433251622" y="1368" width="488.0682842640416" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/base.py:144:coro 0.00% (141 141 7.391300000000001e-05 2.8132837480000004)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">coro</text>
+</g></svg>
+<svg class="func_g" x="686.8426433251622" y="1392" width="488.0682842640416" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/anyio/_core/_tasks.py:322:_run_coro 0.00% (141 141 6.3296e-05 2.8133847110000003)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_coro</text>
+</g></svg>
+<svg class="func_g" x="686.8426433251622" y="1416" width="488.0682842640416" height="23"><g>
+    <title>~:0:&lt;method 'run' of '_contextvars.Context' objects&gt; 0.01% (213 213 0.000179948 2.814244663)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'run' of '_contextvars.Context' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="686.8459116145675" y="1440" width="488.06501597463625" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/events.py:86:_run 0.02% (528 528 0.00052488 2.830430121)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run</text>
+</g></svg>
+<svg class="func_g" x="686.8459116145675" y="1464" width="488.024918006255" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (504 504 0.00023800600000000002 2.830451334)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="1175.9109275892038" y="1200" width="7.7177786723225825" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/validation_utils.py:125:validate_query_length 0.00% (12 12 6.3126e-05 0.024906750000000002)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">validate_query_length</text>
+</g></svg>
+<svg class="func_g" x="1175.9109275892038" y="1224" width="7.7177786723225825" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/backend_utils.py:29:validate_query_length 0.00% (12 12 2.8831000000000002e-05 0.024937958000000003)</title>
+    <rect height="100%" width="100%" fill="rgb(218, 218, 218)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">validate_query_length</text>
+</g></svg>
+<svg class="func_g" x="1175.9109275892038" y="1248" width="7.7177786723225825" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py:54:run 0.00% (12 12 2.0541000000000002e-05 0.024958499000000002)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run</text>
+</g></svg>
+<svg class="func_g" x="1175.9109275892038" y="1272" width="7.7177786723225825" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/selectors.py:558:select 0.00% (27 27 0.00014871800000000002 0.49407062700000004)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">select</text>
+</g></svg>
+<svg class="func_g" x="1175.9109275892038" y="1296" width="7.717778672322586" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (300 11 0.00041170100000000005 0.000147958)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="1184.6287062615263" y="1152" width="11.90332078988087" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/llm_utils.py:652:tokenize_with_llm 0.00% (21 21 5.0664e-05 0.036383039)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">tokenize_with_llm</text>
+</g></svg>
+<svg class="func_g" x="1184.6287062615263" y="1176" width="11.90332078988087" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/common/retry_utils.py:180:wrapper 0.00% (21 21 7.479600000000001e-05 0.036680084)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapper</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1200" width="11.735592004696928" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/query_rephrasing.py:189:rephrase_query_with_context 0.00% (3 3 4.7959000000000006e-05 2.793860834)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">rephrase_query_with_context</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1224" width="11.735592004696928" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/services/chatbot/app.py:333:chat_completion 0.00% (3 3 6.404300000000001e-05 2.7979302080000004)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">chat_completion</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1248" width="11.735592004696928" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:363:run_endpoint_function 0.01% (39 39 0.00023145400000000002 2.8034267870000003)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">run_endpoint_function</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1272" width="11.735592004696928" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:428:app 0.00% (39 39 5.9883e-05 2.803520375)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1296" width="11.735592004696928" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:145:app 0.01% (99 99 0.000357337 2.810346795)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1320" width="11.735592004696928" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:31:wrapped_app 0.01% (141 141 0.00017567 2.811768712)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapped_app</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1344" width="5.366242349389055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:142:app 0.00% (141 141 4.6824000000000004e-05 2.811815536)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1368" width="5.366242349389055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/routing.py:280:handle 0.00% (141 141 5.7999000000000005e-05 2.811886244)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">handle</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1392" width="5.366242349389055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:1314:handle 0.00% (141 141 8.2546e-05 2.8119687900000003)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">handle</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1416" width="5.366242349389055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:2791:app 0.00% (141 141 5.4546e-05 2.812029417)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1440" width="5.366242349389055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/routing.py:679:__call__ 0.00% (141 141 0.000142876 2.812415919)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1464" width="5.366242349389055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:15:__call__ 0.00% (141 141 5.7455000000000005e-05 2.812473374)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1488" width="5.366242349389055" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:31:wrapped_app 0.00% (141 141 7.4126e-05 2.8125605)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">wrapped_app</text>
+</g></svg>
+<svg class="func_g" x="1184.682899611336" y="1512" width="2.1823445377495947" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/fastapi/routing.py:142:app 0.00% (141 141 4.6824000000000004e-05 2.811815536)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">app</text>
+</g></svg>
+<svg class="func_g" x="1187.8652441490856" y="1512" width="2.1838978116394605" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:47:__call__ 0.02% (141 141 0.000624709 2.8131879580000003)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1187.8652441490856" y="1536" width="2.1838978116394605" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/base.py:144:coro 0.00% (141 141 7.391300000000001e-05 2.8132837480000004)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">coro</text>
+</g></svg>
+<svg class="func_g" x="1187.8652441490856" y="1560" width="2.1838978116394605" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/anyio/_core/_tasks.py:322:_run_coro 0.00% (141 141 6.3296e-05 2.8133847110000003)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_coro</text>
+</g></svg>
+<svg class="func_g" x="1187.8652441490856" y="1584" width="2.1838978116394605" height="23"><g>
+    <title>~:0:&lt;method 'run' of '_contextvars.Context' objects&gt; 0.01% (213 213 0.000179948 2.814244663)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'run' of '_contextvars.Context' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="1187.8652654260725" y="1608" width="2.1838765346525433" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/events.py:86:_run 0.02% (528 528 0.00052488 2.830430121)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run</text>
+</g></svg>
+<svg class="func_g" x="1187.8652654260725" y="1632" width="2.1836154916900616" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (504 504 0.00023800600000000002 2.830451334)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+<svg class="func_g" x="1191.0491419607251" y="1344" width="5.369349655307872" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:47:__call__ 0.02% (141 141 0.000624709 2.8131879580000003)</title>
+    <rect height="100%" width="100%" fill="rgb(190, 190, 190)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">__call__</text>
+</g></svg>
+<svg class="func_g" x="1191.0491419607251" y="1368" width="5.369349655307872" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/starlette/middleware/base.py:144:coro 0.00% (141 141 7.391300000000001e-05 2.8132837480000004)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">coro</text>
+</g></svg>
+<svg class="func_g" x="1191.0491419607251" y="1392" width="5.369349655307872" height="23"><g>
+    <title>/Users/sats/Code/project-ai-services/hack/tilt/.venv/lib/python3.12/site-packages/anyio/_core/_tasks.py:322:_run_coro 0.00% (141 141 6.3296e-05 2.8133847110000003)</title>
+    <rect height="100%" width="100%" fill="rgb(211, 211, 211)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_coro</text>
+</g></svg>
+<svg class="func_g" x="1191.0491419607251" y="1416" width="5.369349655307872" height="23"><g>
+    <title>~:0:&lt;method 'run' of '_contextvars.Context' objects&gt; 0.01% (213 213 0.000179948 2.814244663)</title>
+    <rect height="100%" width="100%" fill="rgb(197, 197, 197)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">&lt;method 'run' of '_contextvars.Context' objects&gt;</text>
+</g></svg>
+<svg class="func_g" x="1191.049184525084" y="1440" width="5.369307090948932" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/events.py:86:_run 0.02% (528 528 0.00052488 2.830430121)</title>
+    <rect height="100%" width="100%" fill="rgb(225, 225, 225)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run</text>
+</g></svg>
+<svg class="func_g" x="1191.049184525084" y="1464" width="5.368784877611234" height="23"><g>
+    <title>/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:1922:_run_once 0.01% (504 504 0.00023800600000000002 2.830451334)</title>
+    <rect height="100%" width="100%" fill="rgb(232, 232, 232)" rx="2" ry="2" />
+    <text alignment-baseline="central" x="4.0" y="12.0" font-size="12px" fill="rgb(0,0,0)">_run_once</text>
+</g></svg>
+</svg>

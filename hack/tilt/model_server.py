@@ -27,9 +27,13 @@ import json
 import logging
 import os
 import threading
+import time
 import uuid
 from contextlib import asynccontextmanager
 
+import jwt
+from jwt.algorithms import ECAlgorithm
+from cryptography.hazmat.primitives.asymmetric import ec
 import uvicorn
 from fastapi import APIRouter, FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse, StreamingResponse
@@ -152,6 +156,39 @@ async def health():
     if not Models.ready:
         return JSONResponse({"status": "loading"}, status_code=503)
     return {"status": "ok"}
+
+
+# --------------------------------------------------------------------------- #
+# Mock Auth / JWKS for Local Development: /.well-known/jwks.json and /auth/token
+# --------------------------------------------------------------------------- #
+_auth_key = ec.generate_private_key(ec.SECP256R1())
+_auth_kid = "tilt-rag-local-dev-key"
+
+
+@app.get("/.well-known/jwks.json")
+async def jwks():
+    jwk = json.loads(ECAlgorithm.to_jwk(_auth_key.public_key()))
+    jwk.update({"kid": _auth_kid, "use": "sig", "alg": "ES256"})
+    return {"keys": [jwk]}
+
+
+@app.get("/auth/token")
+async def generate_token(aud: str = "chat", role: str = "admin"):
+    now = int(time.time())
+    claims = {
+        "iss": "ai-services-catalog-server",
+        "aud": [aud],
+        "sub": "tilt-dev-user",
+        "iat": now,
+        "nbf": now,
+        "exp": now + 86400 * 30,
+        "jti": str(uuid.uuid4()),
+        "scope": f"{aud}:{role}",
+        "idp": "local",
+        "typ": "user",
+    }
+    token = jwt.encode(claims, _auth_key, algorithm="ES256", headers={"kid": _auth_kid})
+    return {"token": token, "claims": claims}
 
 
 def _models_payload(model_id: str, max_len: int) -> dict:
